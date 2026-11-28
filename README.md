@@ -3,11 +3,11 @@
 
 # Igor Luiz
 
-### AI Engineering · Backend Development · Enterprise Systems
+### AI & Automation Engineer · Intelligent Agents · Backend Systems
 
-**Intelligent automation, scalable backends and business-oriented software.**
+**Designing autonomous agents and automated workflows that run real business operations.**
 
-`Artificial Intelligence` · `Process Automation` · `Software Engineering`
+`AI Agents` · `Process Automation` · `Backend Engineering`
 
 <br>
 
@@ -33,38 +33,38 @@
 <tr>
 <td width="50%" valign="top">
 
-### Artificial Intelligence
+### AI Agents
 
-Applied AI for software systems, intelligent workflows and operational efficiency.
+Autonomous agents that handle real workflows — qualification, outreach, scheduling and decision support — orchestrated with LLMs.
 
-`AI Integration` `Intelligent Agents` `LLMs`
+`LLM Orchestration` `Agent Design` `Prompt Engineering`
 
 </td>
 <td width="50%" valign="top">
 
-### Backend Engineering
+### Intelligent Automation
 
-Application architecture, API development, data processing and service integration.
+Turning repetitive, manual operations into automated pipelines that run without supervision.
 
-`Python` `FastAPI` `C#` `.NET`
+`Workflow Automation` `Integrations` `Data Pipelines`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Process Automation
+### Backend Engineering
 
-Reducing repetitive operations through automated workflows and system integrations.
+API design, service architecture and system integration behind the agents and automations.
 
-`Python` `APIs` `Data Processing`
+`Python` `FastAPI` `C#` `.NET`
 
 </td>
 <td width="50%" valign="top">
 
 ### Enterprise Systems
 
-Business applications designed around structured data, operational processes and maintainability.
+Business-critical applications built around structured data, operational processes and maintainability.
 
 `PostgreSQL` `SQLite` `SQL`
 
@@ -101,19 +101,19 @@ Business applications designed around structured data, operational processes and
 
 ## Technology Stack
 
-### AI & Automation
+### AI, Agents & Automation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-161B22?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" />
+  <img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" />
+  <img src="https://img.shields.io/badge/LLM_Orchestration-161B22?style=for-the-badge&logo=openai&logoColor=ffffff" />
   <img src="https://img.shields.io/badge/Automation-161B22?style=for-the-badge&logo=githubactions&logoColor=58A6FF" />
   <img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
 </p>
 
-### Backend & Software Engineering
+### Languages & Backend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,nodejs,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,ts&theme=dark" />
 </p>
 
 ### Databases & Infrastructure
@@ -122,27 +122,21 @@ Business applications designed around structured data, operational processes and
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,linux,git,github,vscode&theme=dark" />
 </p>
 
-### Web Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
-</p>
-
 ---
 
 ## Development Philosophy
 
 <div align="center">
 
-**Automate repetitive work.**
+**Design agents that act, not just answer.**
 
-**Engineer reliable systems.**
+**Automate what shouldn't need a human.**
 
-**Turn complex business processes into practical software.**
+**Engineer backends reliable enough to run a business on.**
 
 <br>
 
-`Understand` → `Architect` → `Develop` → `Integrate` → `Optimize`
+`Understand` → `Design Agent/Workflow` → `Develop` → `Integrate` → `Optimize`
 
 </div>
 
@@ -150,7 +144,7 @@ Business applications designed around structured data, operational processes and
 
 <div align="center">
 
-<sub>IGOR LUIZ · SOFTWARE ENGINEERING</sub>
+<sub>IGOR LUIZ · AI & AUTOMATION ENGINEER</sub>
 
 <sub>RECIFE, BRAZIL</sub>
 
