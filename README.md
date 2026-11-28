@@ -103,38 +103,22 @@ Business-critical applications built around structured data, operational process
 
 <div align="center">
 
-<sub><b>AI, AGENTS & AUTOMATION</b></sub>
-
-<br>
-
-<img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" />
-<img src="https://img.shields.io/badge/LLM_Orchestration-161B22?style=for-the-badge&logo=openai&logoColor=ffffff" />
-<img src="https://img.shields.io/badge/Automation-161B22?style=for-the-badge&logo=githubactions&logoColor=58A6FF" />
-<img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
+<sub><b>AI & AUTOMATION</b></sub>
 
 <br><br>
 
-<sub><b>LANGUAGES & FRAMEWORKS</b></sub>
-
-<br>
-
-<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&logo=csharp&logoColor=9B4F96" />
-<img src="https://img.shields.io/badge/.NET-161B22?style=for-the-badge&logo=dotnet&logoColor=854CE6" />
-<img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/AI_Agents-8AB4F8?style=flat-square&logo=googlegemini&logoColor=0D1117" />
+<img src="https://img.shields.io/badge/LLM_Orchestration-10A37F?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Automation-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white" />
 
 <br><br>
 
-<sub><b>DATA & INFRASTRUCTURE</b></sub>
+<sub><b>LANGUAGES, FRAMEWORKS & TOOLING</b></sub>
 
-<br>
+<br><br>
 
-<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=44A8B6" />
-<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" />
-<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+<img src="https://skillicons.dev/icons?i=python,ts,cs,dotnet,fastapi,postgres,sqlite,git,linux,vscode&theme=dark" />
 
 </div>
 
