@@ -101,26 +101,42 @@ Business-critical applications built around structured data, operational process
 
 ## Technology Stack
 
-### AI, Agents & Automation
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" />
-  <img src="https://img.shields.io/badge/LLM_Orchestration-161B22?style=for-the-badge&logo=openai&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/Automation-161B22?style=for-the-badge&logo=githubactions&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
-</p>
+<sub><b>AI, AGENTS & AUTOMATION</b></sub>
 
-### Languages & Backend
+<br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,ts&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logo=googlegemini&logoColor=8AB4F8" />
+<img src="https://img.shields.io/badge/LLM_Orchestration-161B22?style=for-the-badge&logo=openai&logoColor=ffffff" />
+<img src="https://img.shields.io/badge/Automation-161B22?style=for-the-badge&logo=githubactions&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/REST_APIs-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
 
-### Databases & Infrastructure
+<br><br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,linux,git,github,vscode&theme=dark" />
-</p>
+<sub><b>LANGUAGES & FRAMEWORKS</b></sub>
+
+<br>
+
+<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/C%23-161B22?style=for-the-badge&logo=csharp&logoColor=9B4F96" />
+<img src="https://img.shields.io/badge/.NET-161B22?style=for-the-badge&logo=dotnet&logoColor=854CE6" />
+<img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
+
+<br><br>
+
+<sub><b>DATA & INFRASTRUCTURE</b></sub>
+
+<br>
+
+<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/SQLite-161B22?style=for-the-badge&logo=sqlite&logoColor=44A8B6" />
+<img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" />
+<img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+
+</div>
 
 ---
 
